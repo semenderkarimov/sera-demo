@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sera – KI-Telefonassistentin für badheizkoerper.shop (Demo)</title>
+  <style>
+    :root { --akzent: #1f6feb; --text: #1c1c1c; --grau: #5b5b5b; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: var(--text); background: #f6f7f9; line-height: 1.55;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 56px 24px 120px; }
+    .marke { font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: var(--grau); }
+    h1 { font-size: 34px; line-height: 1.2; margin: 8px 0 16px; }
+    p { margin: 0 0 16px; }
+    .karte {
+      background: #fff; border-radius: 12px; padding: 24px; margin: 28px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,.08);
+    }
+    h2 { font-size: 18px; margin: 0 0 12px; }
+    ul { margin: 0; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .hinweis { font-size: 14px; color: var(--grau); }
+    code { background: #eef1f5; padding: 1px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="marke">SeRa · Demo</div>
+    <h1>Sera – die KI-Telefonassistentin für badheizkoerper.shop</h1>
+    <p>Klicken Sie unten rechts auf das Symbol und sprechen Sie mit Sera, so als würden Sie im Shop anrufen. Sie können Sera jederzeit unterbrechen.</p>
+
+    <div class="karte">
+      <h2>Das können Sie ausprobieren</h2>
+      <ul>
+        <li><strong>Produktberatung:</strong> „Ich suche einen Austauschheizkörper mit 900/940 Anschlussabstand, in Schwarz.“</li>
+        <li><strong>Größe:</strong> „Haben Sie einen elektrischen Handtuchheizkörper, 60 breit und 160 hoch?“</li>
+        <li><strong>Bestellstatus:</strong> „Wo ist meine Bestellung?“ – Testbestellung <code>9002</code> mit PLZ <code>44137</code></li>
+        <li><strong>Rückruf:</strong> „Ich hätte gern einen Rückruf vom Team.“</li>
+        <li><strong>Shopfragen:</strong> Lieferzeit, Rückgabe, Garantie</li>
+      </ul>
+    </div>
+
+    <p class="hinweis">Dies ist eine Demo. Produkte und Preise stammen aus dem öffentlichen Katalog von badheizkoerper.shop, die Bestellungen sind Testdaten. Gespräche werden zu Testzwecken verarbeitet. Bitte geben Sie keine echten persönlichen Daten an.</p>
+  </main>
+
+  <!-- LiveKit Agent Embed Widget – Agent-ID aus dem LiveKit-Dashboard -->
+  <script src="https://cloud.livekit.io/embed-popup.js"
+          data-lk-agent="CA_ykJHLUozsziQ"
+          data-lk-theme="light"
+          data-lk-color="#1f6feb"></script>
+</body>
+</html>
